@@ -1,0 +1,20 @@
+{
+  "manifest": "sample_data\\gestures\\manifest.json",
+  "profile": "default",
+  "dominant_hand": "Right",
+  "onnx_gesture_model": null,
+  "onnx_min_confidence": 0.62,
+  "tests": [
+    {
+      "name": "no-hand-no-false-positives",
+      "ok": true,
+      "video": "C:\\Users\\umair\\Videos\\CV Project 2\\sample_data\\gestures\\no_hand_motion.mp4",
+      "frames": 120,
+      "counts": {},
+      "errors": [],
+      "warning": "mediapipe is required. Install with: pip install mediapipe"
+    }
+  ],
+  "failed": 0,
+  "passed": 1
+}

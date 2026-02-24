@@ -1,0 +1,39 @@
+{
+  "tests": [
+    {
+      "name": "peace-color-cycle",
+      "video": "sample_data/gestures/clips/peace_color/peace_color_01.mp4",
+      "expect": {
+        "color_cycle": { "min": 1, "max": 3 }
+      }
+    },
+    {
+      "name": "undo-hold",
+      "video": "sample_data/gestures/clips/two_finger_undo/two_finger_undo_01.mp4",
+      "expect": {
+        "undo": { "min": 1, "max": 3 }
+      }
+    },
+    {
+      "name": "clear-hold",
+      "video": "sample_data/gestures/clips/open_palm_clear/open_palm_clear_01.mp4",
+      "expect": {
+        "clear_canvas": { "min": 1, "max": 2 }
+      }
+    },
+    {
+      "name": "tool-cycle",
+      "video": "sample_data/gestures/clips/three_finger_tool/three_finger_tool_01.mp4",
+      "expect": {
+        "tool_cycle": { "min": 1, "max": 3 }
+      }
+    },
+    {
+      "name": "pinch-toggle",
+      "video": "sample_data/gestures/clips/pinch_toggle/pinch_toggle_01.mp4",
+      "expect": {
+        "pen_toggle": { "min": 1, "max": 4 }
+      }
+    }
+  ]
+}

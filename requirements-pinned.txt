@@ -1,0 +1,15 @@
+opencv-python==4.10.0.84
+numpy==1.26.4
+matplotlib==3.9.2
+torch==2.4.1
+torchvision==0.19.1
+tqdm==4.66.5
+Pillow==10.4.0
+mediapipe==0.10.14
+pandas==2.2.2
+scikit-learn==1.5.2
+joblib==1.4.2
+scikit-image==0.24.0
+streamlit==1.38.0
+onnx==1.16.2
+onnxruntime==1.19.2

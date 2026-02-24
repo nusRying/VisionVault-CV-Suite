@@ -1,0 +1,20 @@
+{
+  "generated_by": "scripts/create_sample_data.py",
+  "camera_estimation": {
+    "pair_images": [
+      "camera_estimation/images/img1.png",
+      "camera_estimation/images/img2.png"
+    ],
+    "calibration_images": "camera_estimation/calibration_images/*.png",
+    "checkerboard": "9x6 internal corners"
+  },
+  "optic_disc": {
+    "fundus": "optic_disc/sample_fundus.png",
+    "mask": "optic_disc/sample_mask.png"
+  },
+  "gestures": {
+    "ci_clip": "gestures/no_hand_motion.mp4",
+    "ci_manifest": "gestures/manifest_ci.json",
+    "local_manifest": "gestures/manifest.json"
+  }
+}

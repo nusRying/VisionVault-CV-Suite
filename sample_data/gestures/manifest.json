@@ -1,0 +1,25 @@
+{
+  "tests": [
+    {
+      "name": "no-hand-no-false-positives",
+      "video": "sample_data/gestures/no_hand_motion.mp4",
+      "expect": {
+        "pen_toggle": {
+          "max": 0
+        },
+        "color_cycle": {
+          "max": 0
+        },
+        "undo": {
+          "max": 0
+        },
+        "tool_cycle": {
+          "max": 0
+        },
+        "clear_canvas": {
+          "max": 0
+        }
+      }
+    }
+  ]
+}
